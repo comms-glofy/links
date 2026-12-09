@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T17:30:00Z",
-  "updatedBy": "Comms",
+  "updatedAt": "2026-12-09T19:43:54.827Z",
+  "updatedBy": "Comms Dept",
   "profile": {
     "title": "Verified AI talent for global teams",
     "intro": "Glofy is a Nearshore Talent company. We connect companies in the US and Europe with senior tech and AI professionals from Latin America, vetted and ready to work in your time zone.",
@@ -126,7 +126,7 @@
   },
   "faq": {
     "show": true,
-    "title": "Glofy in brief",
+    "title": "About us",
     "items": [
       {
         "q": "What does Glofy do?",
