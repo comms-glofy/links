@@ -194,7 +194,7 @@ function render(c){
   h+='<aside class="brand">';
   h+='<span class="logo" role="img" aria-label="Glofy"></span>';
   h+='<h1>'+esc(p.title)+'</h1>';
-  h+='<p class="intro">'+esc(p.intro)+'</p>';
+  if(p.intro&&String(p.intro).trim())h+='<p class="intro">'+esc(p.intro)+'</p>';
   if(show(cl)){
     var st='';for(var i=0;i<5;i++)st+=ICON.star;
     h+='<a class="clutch" href="'+esc(safeUrl(cl.url))+'" target="_blank" rel="noopener" data-t="clutch" aria-label="Rated '+esc(cl.rating)+' out of 5 on Clutch">'+CLUTCH_LOGO+'<b>'+esc(cl.rating)+'</b><span class="stars">'+st+'</span></a>';
