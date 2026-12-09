@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T19:52:57.670Z",
-  "updatedBy": "Comms Dept",
+  "updatedAt": "2026-12-09T20:12:10.713Z",
+  "updatedBy": "comms@glofy.co",
   "profile": {
     "title": "Verified AI talent for global teams",
     "intro": "",
@@ -27,15 +27,6 @@
   ],
   "links": [
     {
-      "id": "web",
-      "show": true,
-      "title": "Website",
-      "description": "Services, roles and how our Nearshore Talent model works.",
-      "url": "https://glofy.co",
-      "badge": "glofy.co",
-      "highlight": false
-    },
-    {
       "id": "jobs",
       "show": true,
       "title": "Join our team",
@@ -51,6 +42,15 @@
       "description": "See how your Resume performs in a hiring context.",
       "url": "https://glofy.co/checker",
       "badge": "Free tool",
+      "highlight": false
+    },
+    {
+      "id": "web",
+      "show": true,
+      "title": "Website",
+      "description": "Services, roles and how our Nearshore Talent model works.",
+      "url": "https://glofy.co",
+      "badge": "glofy.co",
       "highlight": false
     },
     {
