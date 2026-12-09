@@ -502,7 +502,7 @@ function validate() {
   document.querySelectorAll('#form [data-path]').forEach((el) => {
     const p = el.dataset.path; const v = el.value || '';
     if (el.getAttribute('inputmode') === 'url' && !/^https:\/\/[^\s<>"']+\.[^\s<>"']+$/i.test(v)) { el.classList.add('bad'); errs.push('Link inválido en "' + (el.closest('.item') ? el.closest('.item').querySelector('strong').textContent : p) + '": tiene que empezar con https://'); }
-    if (/(^profile\.(title|intro)$|\.title$|\.name$|prompt$|\.items\.\d+\.(q|a)$)/.test(p) && el.tagName !== 'SELECT' && !v.trim()) { el.classList.add('bad'); errs.push('Falta completar un campo obligatorio (' + p + ').'); }
+    if (/(^profile\.title$|\.title$|\.name$|prompt$|\.items\.\d+\.(q|a)$)/.test(p) && el.tagName !== 'SELECT' && !v.trim()) { el.classList.add('bad'); errs.push('Falta completar un campo obligatorio (' + p + ').'); }
   });
   return errs;
 }
