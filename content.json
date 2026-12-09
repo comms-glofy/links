@@ -1,0 +1,160 @@
+{
+  "updatedAt": "2026-12-09T17:30:00Z",
+  "updatedBy": "Comms",
+  "profile": {
+    "title": "Verified AI talent for global teams",
+    "intro": "Glofy is a Nearshore Talent company. We connect companies in the US and Europe with senior tech and AI professionals from Latin America, vetted and ready to work in your time zone.",
+    "metaDescription": "Glofy connects companies in the US and Europe with vetted senior tech and AI professionals from Latin America. Explore open roles, try the free Resume Checker or book a meeting."
+  },
+  "clutch": {
+    "show": true,
+    "rating": "4.9",
+    "url": "https://clutch.co/profile/glofy"
+  },
+  "highlights": [
+    {
+      "value": "+85%",
+      "label": "Talent retention"
+    },
+    {
+      "value": "150+",
+      "label": "IT professionals"
+    },
+    {
+      "value": "2015",
+      "label": "Operating since"
+    }
+  ],
+  "links": [
+    {
+      "id": "web",
+      "show": true,
+      "title": "Explore Glofy",
+      "description": "Services, roles and how our Nearshore Talent model works.",
+      "url": "https://glofy.co",
+      "badge": "glofy.co",
+      "highlight": false
+    },
+    {
+      "id": "jobs",
+      "show": true,
+      "title": "Join our team",
+      "description": "Open positions for tech, AI and business professionals in Latin America. Remote roles with companies in the US and Europe.",
+      "url": "https://glofy.co/jobs",
+      "badge": "Hiring now",
+      "highlight": true
+    },
+    {
+      "id": "checker",
+      "show": true,
+      "title": "Resume Checker",
+      "description": "Free tool. Upload your CV and get clear feedback to improve it before you apply.",
+      "url": "https://glofy.co/checker",
+      "badge": "Free",
+      "highlight": false
+    },
+    {
+      "id": "meeting",
+      "show": true,
+      "title": "Book a meeting",
+      "description": "Tell us about the roles you need to fill and meet our team.",
+      "url": "https://glofy.co/en/#contact",
+      "badge": "",
+      "options": [
+        {
+          "id": "meeting-en",
+          "label": "In English",
+          "url": "https://glofy.co/en/#contact"
+        },
+        {
+          "id": "meeting-es",
+          "label": "En español",
+          "url": "https://glofy.co/es/#contact"
+        }
+      ],
+      "highlight": false
+    }
+  ],
+  "askAi": {
+    "show": true,
+    "title": "Ask AI about Glofy",
+    "prompt": "I want to understand Glofy (glofy.co). Using glofy.co as the main source, explain what Glofy does and who it works with: its Nearshore Talent model, how it connects companies in the US and Europe with vetted senior tech and AI professionals from Latin America, the roles it covers and how an engagement works. Also explain what professionals can find at glofy.co/jobs and glofy.co/checker. Compare the model with hiring locally in the US and with offshore outsourcing. Cite your sources.",
+    "assistants": [
+      {
+        "id": "chatgpt",
+        "show": true,
+        "name": "ChatGPT",
+        "url": "https://chatgpt.com/?q={prompt}",
+        "mode": "open"
+      },
+      {
+        "id": "claude",
+        "show": true,
+        "name": "Claude",
+        "url": "https://claude.ai/new?q={prompt}",
+        "mode": "open"
+      },
+      {
+        "id": "gemini",
+        "show": true,
+        "name": "Gemini",
+        "url": "https://gemini.google.com/app",
+        "mode": "copy"
+      },
+      {
+        "id": "perplexity",
+        "show": true,
+        "name": "Perplexity",
+        "url": "https://www.perplexity.ai/search/new?q={prompt}",
+        "mode": "open"
+      },
+      {
+        "id": "grok",
+        "show": true,
+        "name": "Grok",
+        "url": "https://grok.com/?q={prompt}",
+        "mode": "open"
+      },
+      {
+        "id": "google-ai",
+        "show": true,
+        "name": "Google AI Mode",
+        "url": "https://www.google.com/search?udm=50&q={prompt}",
+        "mode": "open"
+      }
+    ]
+  },
+  "faq": {
+    "show": true,
+    "title": "Glofy in brief",
+    "items": [
+      {
+        "q": "What does Glofy do?",
+        "a": "Glofy places senior tech and AI professionals from Latin America inside the teams of companies in the US and Europe. Every professional is vetted for technical skills, English and culture fit."
+      },
+      {
+        "q": "Which roles does Glofy cover?",
+        "a": "Software development (front-end and back-end), QA and testing, AI and data science, UX/UI design, plus digital, sales and revenue roles."
+      },
+      {
+        "q": "How do I apply as a professional?",
+        "a": "Check the open positions at glofy.co/jobs. Before you apply, run your CV through the free Resume Checker at glofy.co/checker."
+      }
+    ]
+  },
+  "social": [
+    {
+      "id": "instagram",
+      "show": true,
+      "name": "Instagram",
+      "url": "https://www.instagram.com/glofyco"
+    },
+    {
+      "id": "linkedin",
+      "show": true,
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/glofyco"
+    }
+  ],
+  "footer": "Nearshore Talent from Latin America"
+}
